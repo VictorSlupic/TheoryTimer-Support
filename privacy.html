@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+
+  <title>Privacy notice · TheoryTimer for Windows</title>
+  <meta name="description" content="How TheoryTimer stores study records on Windows, how to export or erase your data, and how Microsoft Store, diagnostics and support work.">
+  <link rel="icon" href="BookDial-300.png">
+  <link rel="stylesheet" href="help.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to privacy notice</a>
+
+  <header>
+    <div class="bar wrap">
+      <a class="brand" href="index.html"><img src="BookDial-300.png" alt="" width="45" height="45">TheoryTimer</a>
+      <nav aria-label="Main"><a href="index.html">Support</a><a aria-current="page" href="privacy.html">Privacy</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="sky"><div class="wrap">
+      <p class="eyebrow">TheoryTimer for Windows</p>
+      <h1>Privacy notice</h1>
+      <p class="lead">Your study history stays on your PC.</p>
+    </div></div>
+  </header>
+  <main class="wrap columns" id="main" tabindex="-1">
+    <nav class="contents" aria-label="On this page">
+      <strong>On this page</strong>
+      <a href="#records">Study records</a>
+      <a href="#screens">Display settings</a>
+      <a href="#clear">Export and delete</a>
+      <a href="#microsoft">Microsoft services</a>
+      <a href="#website">This website</a>
+      <a href="#contact">Contact and choices</a>
+    </nav>
+    <article aria-label="Privacy notice for the Microsoft Store edition">
+      <p class="byline">VictorSlupic · Effective 20 December 2026</p>
+      <p>This notice covers the Microsoft Store edition of TheoryTimer for Windows and these support pages. You can use the timer without a TheoryTimer account. The app has no advertising trackers and does not send study records to the publisher or synchronize them across devices.</p>
+      <section id="records">
+        <h2>Study records</h2>
+        <p>To run your plan and show your progress, TheoryTimer saves your timer, alert and screen preferences, your current plan and your completed sessions. While the timer runs, the app periodically saves your place so you can resume after an interruption.</p>
+        <p>The app stores these records in its local Microsoft Edge WebView2 profile under your Windows account. It also keeps a readable recovery file containing each completed session’s timestamp, local date, finish time and focus minutes. At startup, the timer checks this copy for missing sessions.</p>
+        <p>The app uses the <code>TheoryTimerStore</code> folder in local app data. The profile is in <code>Profile</code> and the recovery copy is in <code>Backups/sessions.csv</code>. Windows may redirect these folders to package storage.</p>
+        <p>Records persist between launches until cleared. Windows account permissions help restrict access. Anyone with sufficient access to those files can read them. Lock your PC when you leave it and use separate Windows accounts on a shared device.</p>
+      </section>
+      <section id="screens">
+        <h2>Display settings</h2>
+        <p>To remember your choices and place the temporary screen covers, TheoryTimer reads display identifiers, positions, dimensions and which monitor is primary. It does not read the contents of your screen, papers or other apps.</p>
+        <p>You can choose <strong>Stay on</strong> to keep the displays visible. When available, the app registers <span class="keys"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F8</kbd></span> with Windows so you can uncover them from another app.</p>
+      </section>
+      <section id="clear">
+        <h2>Export and delete</h2>
+        <p>Open <strong>History</strong> to review completed sessions. <strong>Save CSV</strong> writes daily totals to a folder you choose. A cloud service may copy files saved in a synced folder.</p>
+        <h3>Clear study data on this PC</h3>
+        <ol>
+          <li>Stop or pause the timer. Save a CSV first if you want to keep daily totals.</li>
+          <li>Open <strong>Settings → Edition → Clear study data</strong>.</li>
+          <li>Tick <strong>I understand this cannot be undone.</strong> Then choose <strong>Clear study data</strong> again.</li>
+        </ol>
+        <p>This removes local study history, daily counts, the current plan and progress, including a paused interval. It resets timer, alert and screen preferences and removes the app’s recovery copy. The initial display setup returns.</p>
+        <p>If the app reports that data may remain, close any open copy of the recovery file and try again. Delete exported CSVs and any copies in your own backups separately. Clearing study data does not reverse a Store purchase or remove Microsoft’s transaction records.</p>
+      </section>
+      <section id="microsoft">
+        <h2>Microsoft services</h2>
+        <h3>Purchases and licenses</h3>
+        <p>Microsoft Store handles your Store account, payment and ownership of the optional one-time Pro unlock. TheoryTimer asks the Store about product availability, the current offer and whether you have an active license. The app does not receive your payment card details.</p>
+        <p>The publisher can see aggregate Microsoft Store reports about product views, installations and sales. See <a href="index.html#pro">how to restore Pro</a> if a purchase is missing.</p>
+        <h3>Windows and WebView2</h3>
+        <p>Windows and Microsoft Edge WebView2 can process diagnostic information, including crash reports. To review your choices, search Windows Settings for <strong>Diagnostics &amp; feedback</strong>. See <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy" rel="noreferrer">WebView2 diagnostic data</a> and the <a href="https://privacy.microsoft.com/privacystatement" rel="noreferrer">Microsoft Privacy Statement</a> for details about Microsoft’s practices.</p>
+      </section>
+      <section id="website">
+        <h2>This website</h2>
+        <p>These pages have no analytics scripts, advertising trackers or tracking cookies. GitHub Pages hosts them. When you visit, GitHub receives the request for the page and logs your IP address for security, even if you have no GitHub account. The request can also include the time and information about your browser.</p>
+        <p>GitHub may process this information outside the European Economic Area, including in the United States. The <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub Privacy Statement</a> explains its safeguards for international transfers and how it determines retention based on the purpose and its legal obligations. External links take you to sites with their own privacy practices.</p>
+      </section>
+      <section id="contact">
+        <h2>Contact and choices</h2>
+        <p>The publisher below is responsible for handling your support requests. Email is optional. We use your email address and message to investigate and reply. Our legitimate interest is to help users resolve issues with the app. We need a working reply address to respond. Please leave out private documents, passwords, study records and payment details.</p>
+        <p>Hostinger Mail processes these messages for us. Hostinger says it stores mailbox data and backups in France and Germany. See <a href="https://www.hostinger.com/support/hostinger-mail-data-location-backups-and-subprocessors/" rel="noreferrer">Hostinger’s mail storage and service providers</a>. Other providers involved in delivering your email may process it elsewhere.</p>
+        <p>We keep your emails while we resolve your request and delete them within 30 days of closing it. If a legal duty or active dispute requires specific records, we keep those records only for as long as needed for that purpose. Provider backups may persist after mailbox deletion.</p>
+        <p>You can ask for access, correction, erasure or restriction of information you sent us. You can object to processing based on legitimate interests and request portability where applicable. You may complain to your local data protection authority. We cannot retrieve or erase your local study records remotely. Use <a href="#clear">Clear study data</a> on your PC.</p>
+        <p class="contact"><strong>VictorSlupic</strong><br><a href="mailto:theorytimer@victorslupic.me">theorytimer@victorslupic.me</a></p>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap"><span><img src="Bird-300.png" width="38" height="38" alt="">Built for scientists in the making.</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+:root {
+  --paper: #fffcf6;
+  --ink: #103439;
+  --text: #29484c;
+  --muted: #4a6364;
+  --line: #c9d6d2;
+  --accent: #a44016;
+  --link: #095e64;
+  --serif: Constantia, Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background: var(--paper);
+  font: 106.25%/1.65 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+}
+*, *::before, *::after {box-sizing: border-box}
+body, p, h1, h2, h3 {margin: 0}
+body {overflow-wrap: anywhere}
+.wrap {width: min(91%, 66rem); margin-inline: auto}
+.skip {position: absolute; z-index: 1; background: white; padding: .65rem 1rem; top: .5rem; left: .5rem; transform: translateY(-180%)}
+.skip:focus {transform: none}
+a {color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .19em}
+a:hover, summary:hover {color: var(--accent)}
+:focus-visible {outline: 3px solid #aa430f; outline-offset: 3px; border-radius: .2rem}
+main:focus {outline: none}
+.draft {padding: .28rem 4%; text-align: center; color: #73330c; background: #ffedcd; font-size: .82rem}
+.bar, .bar nav, .brand, footer .wrap, footer span {display: flex; align-items: center}
+.bar, footer .wrap {justify-content: space-between; gap: .75rem; flex-wrap: wrap}
+.bar {padding-block: 1.05rem}
+.brand {gap: .65rem; font: bold 1.65rem/1 var(--serif); color: var(--ink); letter-spacing: -.04em; text-decoration: none}
+.bar nav {gap: clamp(1.05rem,3.8vw,2.4rem)}
+nav a {text-decoration: none; display: inline-flex; align-items: center; min-height: 2.45rem; color: var(--text); font-weight: 500}
+nav a:hover {text-decoration: underline}
+nav a[aria-current] {box-shadow: inset 0 -3px #d16629; color: var(--ink); font-weight: 700}
+.sky {
+  padding: clamp(2.2rem,4vw,3.75rem) 0 clamp(2.85rem,5vw,4.25rem);
+  background: url(horizon.svg) right bottom / auto 100% no-repeat, linear-gradient(#c6e2e4,#edf0e3 54%,#ffe8bc);
+  box-shadow: inset 0 -1px #19434820;
+}
+.eyebrow, .contents strong {font-size: .76rem; letter-spacing: .13em; text-transform: uppercase; color: var(--muted); font-weight: 700}
+.eyebrow {color: #255a5b}
+h1, h2 {font-family: var(--serif); color: var(--ink); font-weight: 500; line-height: 1.13; text-wrap: balance}
+h1 {font-size: clamp(2.55rem,5.4vw,4.4rem); letter-spacing: -.045em; margin: .46rem 0 .58rem}
+.lead {font-size: clamp(1.02rem,1.6vw,1.28rem); max-width: 29rem; color: #193e43; line-height: 1.45; text-wrap: pretty}
+.columns {display: grid; grid-template-columns: minmax(11rem,1fr) minmax(0,3fr); gap: clamp(2rem,6vw,5.25rem); padding-block: clamp(2.2rem,4.3vw,4rem) 4rem}
+.contents {display: grid; align-self: start; position: sticky; top: 2rem; font-size: .95rem}
+.contents strong {margin: .2rem 0 .85rem}
+.contents a {justify-self: start; min-height: 2.55rem}
+article {max-width: 45rem}
+section {scroll-margin-top: 1.3rem}
+section + section, article > p + section {margin-top: 2.55rem}
+h2 {font-size: clamp(1.68rem,3.25vw,2.18rem); letter-spacing: -.028em; margin-bottom: .95rem}
+h3 {margin: 1.45rem 0 .43rem; color: var(--ink); font-size: 1.1rem; line-height: 1.35}
+strong, summary {font-weight: 650; color: var(--ink)}
+p + p {margin-top: .9rem}
+ol {padding-left: 1.45rem; margin-block: .8rem 1rem}
+li {padding-left: .35rem}
+li + li {margin-top: .55rem}
+li::marker {color: var(--accent); font-weight: 600}
+.notice {border-inline-start: .26rem solid #d86729; background: #f1f5ee; border-radius: 0 .95rem .95rem 0; padding: clamp(1.25rem,3.15vw,2rem)}
+.notice h2 {margin-bottom: .75rem}
+.keys {white-space: nowrap}
+kbd, code {font: .9em/1.45 Consolas, monospace; background: #e6efeb; border-radius: .28rem; color: var(--ink); padding: .1em .3em}
+kbd {background: var(--paper); border: 1px solid #aec4c1; border-bottom-width: 2px; padding-inline: .43em}
+details {border-bottom: 1px solid var(--line)}
+details:first-of-type {border-top: 1px solid var(--line)}
+details[open] {padding-bottom: 1.25rem}
+details > p, details > ol {max-width: 41rem}
+summary {display: flex; align-items: center; justify-content: space-between; gap: .7rem; list-style: none; cursor: pointer; font-size: 1.07rem; line-height: 1.45; padding: 1.06rem .4rem 1.06rem 0}
+summary::-webkit-details-marker {display: none}
+summary::after {content: ""; width: .56rem; height: .56rem; flex: none; margin: -.25rem .26rem 0 0; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); color: var(--link)}
+details[open] summary::after {transform: rotate(225deg); margin-top: .25rem}
+details[open] summary {color: var(--link)}
+.contact {margin-top: 1.2rem; padding-left: 1rem; border-inline-start: 3px solid #d86729}
+.byline {color: var(--muted); font-weight: 500; font-size: .9rem}
+footer {background: #103739; color: #fffcef}
+footer .wrap {padding-block: 1.7rem}
+footer span {gap: .78rem; font: 1.15rem/1.35 var(--serif)}
+footer a {color: #fffcef; padding: .5rem 0}
+footer a:focus-visible {outline-color: #ffb274}
+footer a:hover {color: #ffc184}
+@media (max-width: 76rem) {
+  .sky {background-size: 63% auto, auto}
+  .lead {max-width: 49vw}
+}
+@media (max-width: 45rem) {
+  .columns {display: block; padding-block: 1.65rem 2.6rem}
+  .contents {display: flex; flex-wrap: wrap; gap: .1rem 1.15rem; position: static; margin-bottom: 1.75rem}
+  .contents strong {width: 100%; margin-bottom: .25rem}
+  .contents a {min-height: 2.2rem; color: var(--link); text-decoration: underline}
+  .sky {padding-block: 2.2rem 4.65rem; background-size: min(76%,23rem) auto,auto}
+  .lead {max-width: 58vw}
+}
+@media (max-width: 33rem) {
+  .bar {padding-block: .9rem .35rem; gap: .35rem}
+  .bar nav {width: 100%; justify-content: space-between; gap: .25rem}
+  .brand {font-size: 1.45rem}
+  .brand img {width: 38px; height: 38px}
+  .sky {padding-block: 1.65rem 5.85rem}
+  .lead {max-width: none}
+  .contents {gap: .2rem 1.05rem; font-size: .88rem}
+  .wrap {width: 89%}
+  .notice {padding: 1.1rem 1rem}
+  section + section, article > p + section {margin-top: 2.1rem}
+}
+@media (max-height: 29rem) {.contents {position: static}}
+@media (forced-colors: active) {nav a[aria-current] {text-decoration: underline} .notice {border: solid 2px}}
+@media print {
+  :root {font-size: 11pt; color: #111}
+  .wrap, article {width: 100%; max-width: none}
+  .columns {display: block; padding: 1rem 0}
+  .bar nav, .contents, .skip, footer {display: none}
+  .sky {background: none; box-shadow: none; padding: .5rem 0}
+  h1 {font-size: 2.35rem}
+  h2 {font-size: 1.55rem}
+  h2, h3, summary {break-after: avoid}
+  details::details-content {content-visibility: visible}
+  summary::after {display: none}
+  details {break-inside: avoid; padding-bottom: .8rem}
+}
